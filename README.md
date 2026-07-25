@@ -9,20 +9,13 @@ The app lets users browse home services, view service details, choose a date and
 
 ## Preview
 
-Add your app screenshots here before submission:
+| Home | Service Listing |
+| --- | --- |
+| <img src="screenshots/home.png" width="240" alt="Home screen"> | <img src="screenshots/service-listing.png" width="240" alt="Service listing screen"> |
 
-| Home | Services | Details | Booking |
-| --- | --- | --- | --- |
-| `screenshots/home.png` | `screenshots/services.png` | `screenshots/details.png` | `screenshots/booking.png` |
-
-Recommended screenshots:
-
-- Home screen
-- Service listing screen
-- Service details screen
-- Booking screen
-- Booking confirmation bottom sheet
-- Light and dark theme examples
+| Service Details | Booking Flow |
+| --- | --- |
+| <img src="screenshots/service-details.png" width="240" alt="Service details screen"> | <img src="screenshots/booking.png" width="240" alt="Booking screen"> |
 
 ---
 
