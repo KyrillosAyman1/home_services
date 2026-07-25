@@ -1,43 +1,62 @@
-# Home Services App
+# Home Services Mobile App
 
-Flutter implementation for the internship Home Screen task.
+Flutter implementation of the Arabic Home Services mobile UI exported from:
 
-## Features
+`C:\Users\kero4\Downloads\Home Services Mobile App UI (1)`
 
-- Modern Material 3 mobile home screen
-- Hero section with heading, description, two CTA buttons, and custom illustration
-- Horizontally scrolling service cards
-- Horizontally scrolling customer feedback cards
-- Material 3 bottom navigation bar
-- Reusable widgets and clean folder structure
-- Dummy local data only, no backend
-- Responsive layout for different mobile widths
+## Included
 
-## Project Structure
+- Clean Architecture with a feature-first `lib/` structure.
+- Arabic RTL support.
+- Material Design 3.
+- Responsive mobile-first UI with a max-width shell for wider screens.
+- Dummy data only.
+- Dark and light theme toggle.
+- Home, service listing, service details, booking, and profile features.
+- Task 3 booking flow from service details to booking confirmation.
+- Reusable widgets split by feature and shared `core/widgets`.
+
+## Structure
 
 ```text
 lib/
-  main.dart
-  src/
-    app.dart
-    data/
-      home_dummy_data.dart
-    models/
-      service_item.dart
-      testimonial.dart
-    screens/
-      home_screen.dart
-    theme/
-      app_theme.dart
-    widgets/
-      hero_section.dart
-      home_service_illustration.dart
-      horizontal_card_list.dart
-      rating_stars.dart
-      section_header.dart
-      service_card.dart
-      testimonial_card.dart
+├── core/
+│   ├── constants/
+│   ├── theme/
+│   ├── widgets/
+│   └── utils/
+├── data/
+│   └── dummy_data.dart
+├── models/
+├── features/
+│   ├── home/
+│   ├── service_listing/
+│   ├── service_details/
+│   ├── booking/
+│   └── profile/
+└── main.dart
 ```
+
+## Task 3 Booking Flow
+
+From the service details screen, tap `احجز الآن` to open the booking screen.
+
+The booking screen includes:
+
+- Selected service summary.
+- Date picker.
+- Time picker.
+- Address / location.
+- Additional notes.
+- Booking summary.
+- Total price.
+- Confirm booking button.
+
+## Reverse Engineering Presentation
+
+Presentation-ready research content is available at:
+
+`docs/reverse_engineering_urban_company.md`
 
 ## Run
 
@@ -51,4 +70,9 @@ flutter run
 ```bash
 flutter analyze
 flutter test
+flutter build apk --debug
 ```
+
+The debug APK is generated at:
+
+`build\app\outputs\flutter-apk\app-debug.apk`
